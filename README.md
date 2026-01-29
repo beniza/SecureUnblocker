@@ -1,4 +1,4 @@
-# SafeUnblock
+# SecureUnblocker
 
 A security-conscious CLI utility to remove the **Mark of the Web** (Zone.Identifier) from downloaded files on Windows.
 

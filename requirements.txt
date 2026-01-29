@@ -1,0 +1,8 @@
+# SafeUnblock Dependencies
+# Install with: pip install -r requirements.txt
+
+# Optional: Colored terminal output (recommended)
+colorama>=0.4.6
+
+# Build tools (for creating standalone EXE)
+# pyinstaller>=6.0.0
